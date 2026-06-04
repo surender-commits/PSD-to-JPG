@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+; === Add "To JPG" for PSD files ===
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.psd\shell\To JPG]
+@="To JPG"
+"Icon"="cmd.exe"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.psd\shell\To JPG\command]
+@="\"C:\\PSD to JPG\\psd-to-jpg.bat\" \"%1\""

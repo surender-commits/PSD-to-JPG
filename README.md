@@ -6,6 +6,10 @@ Perfect for users who want a fast PSD-to-JPG workflow without opening Adobe Phot
 
 ---
 
+## Screenshots
+
+<img src="https://github.com/surender-commits/PSD-to-JPG/blob/main/PSD-to-JPG.jpg"  width="auto" height="auto" >
+
 ## Features
 
 * Convert PSD files directly from Windows Explorer
